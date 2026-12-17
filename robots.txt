@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admission/
+Disallow: /receipt.php
+Disallow: /idcard.php
+Disallow: /config/
+Disallow: /sql/
+Disallow: /enquiry/submit.php
+Disallow: /certificate.php
+Disallow: /*?code=
+
+Sitemap: https://www.ncaitnoida.com/sitemap.xml

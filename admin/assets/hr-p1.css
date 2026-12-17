@@ -1,0 +1,10 @@
+/* HR Phase 1 additions - only what hr.css does not already provide */
+.hrmain input.bad,.hrmain select.bad,.hrmain textarea.bad{border-color:#b91c1c;background:#fff7f7}
+.hrmain .jf .showif{grid-column:1/-1}
+.hrmain label.chk{display:flex;gap:8px;align-items:flex-start;font-weight:500;color:#2b1016;margin:6px 0}
+.hrmain label.chk input{width:auto;margin-top:3px}
+.hrmain .rating{display:inline-flex;gap:2px;color:#f59e0b;font-size:15px;letter-spacing:1px}
+.hrmain .probacts{display:flex;gap:10px;flex-wrap:wrap}
+.hrmain .probacts .panel{flex:1 1 280px;margin:0}
+.hrmain .tabnote{font-size:12px;color:#777}
+@media print{.noprint,.hrside{display:none!important}}

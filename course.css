@@ -1,0 +1,158 @@
+.cd-body { background: #fffaf7; }
+.cd-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 5%; background: #57091c; color: #fff; }
+.cd-logo { display: flex; align-items: center; gap: 10px; }
+.cd-logo strong { font-size: 22px; color: #ffd27d; }
+.cd-logo span { font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+.cd-back { color: #ffd27d; font-size: 14px; font-weight: 600; }
+.cd-back:hover { text-decoration: underline; }
+
+.cd-wrap { max-width: 1100px; margin: 0 auto; padding: 32px 5% 60px; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; align-items: start; }
+.cd-level { display: inline-block; border: 1px solid #cbd5ff; background: #f2f4ff; color: #6179d9; border-radius: 999px; padding: 4px 12px; font-size: 12px; font-weight: 600; margin-bottom: 10px; }
+.cd-main h1 { font-size: 32px; color: #101728; margin-bottom: 12px; }
+.cd-stats { display: flex; flex-wrap: wrap; gap: 8px 20px; color: #65708a; font-size: 14px; padding-bottom: 20px; border-bottom: 1px solid #eadfe2; }
+.cd-stats .star { color: #f5a623; }
+.cd-stats b { color: #351018; }
+.cd-sec { margin-top: 26px; }
+.cd-sec h2 { font-size: 20px; color: #57091c; margin-bottom: 10px; }
+.cd-sec p { color: #4a3a3f; font-size: 15px; }
+.cd-list { list-style: none; display: grid; gap: 8px; }
+.cd-list li { position: relative; padding-left: 26px; color: #4a3a3f; font-size: 15px; }
+.cd-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #16a34a; font-weight: 700; }
+
+.cd-side { position: sticky; top: 20px; background: #fff; border: 1px solid #dce1ec; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 20px rgba(28, 34, 52, 0.08); }
+.cd-side img { width: 100%; height: 190px; object-fit: cover; display: block; }
+.cd-side-body { padding: 18px; }
+.cd-enroll { display: block; text-align: center; background: #ffd27d; color: #4b0717; font-weight: 700; padding: 12px; border-radius: 10px; box-shadow: 0 4px 10px rgba(103, 15, 33, 0.16); transition: background .3s, transform .3s; }
+.cd-enroll:hover { background: #e5b45f; transform: translateY(-2px); }
+.cd-side .course-price { margin-bottom: 14px; }
+
+
+/* course detail sections */
+.cd-tabs { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; overflow-x: auto; padding: 10px 0; margin-top: 4px; background: #fffaf7; scrollbar-width: none; }
+.cd-tabs a { white-space: nowrap; padding: 7px 14px; border-radius: 999px; border: 1px solid #eadfe2; background: #fff; color: #57091c; font-size: 13px; font-weight: 600; }
+.cd-tabs a:hover { background: #57091c; color: #ffd27d; }
+.cd-sec { scroll-margin-top: 64px; }
+.cd-mod { font-size: 16px; color: #351018; margin: 16px 0 8px; }
+.cd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.cd-card { background: #fff; border: 1px solid #eadfe2; border-radius: 12px; padding: 14px; display: grid; gap: 4px; }
+.cd-card b { color: #57091c; font-size: 12px; }.cd-card span { color: #4a3a3f; font-size: 14px; }
+.cd-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.cd-chips span { background: #f7e4e8; color: #57091c; border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 600; }
+.cd-facts { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 10px; }
+.cd-facts div { background: #fff; border: 1px solid #eadfe2; border-radius: 12px; padding: 12px 18px; min-width: 120px; }
+.cd-facts small { display: block; color: #8a7a7e; font-size: 12px; }.cd-facts b { color: #351018; font-size: 17px; }
+.cd-fee { display: flex; align-items: baseline; gap: 12px; margin-bottom: 10px; }
+.cd-fee strong { font-size: 32px; color: #57091c; }.cd-fee del { color: #8a7a7e; }.cd-fee em { font-style: normal; background: #e4f6ea; color: #14742f; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; }
+.cd-enroll.cd-inline { display: inline-block; padding: 10px 22px; margin-top: 6px; }
+.cd-faq { background: #fff; border: 1px solid #eadfe2; border-radius: 12px; margin-bottom: 8px; padding: 0 16px; }
+.cd-faq summary { cursor: pointer; padding: 14px 0; font-weight: 600; color: #351018; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.cd-faq summary::after { content: "+"; color: #57091c; font-size: 20px; line-height: 1; }
+.cd-faq[open] summary::after { content: "\2212"; }
+.cd-faq p { padding-bottom: 14px; }
+
+/* ================= RESPONSIVE ================= */
+.cd-body { overflow-x: hidden; }
+.cd-main, .cd-sec { min-width: 0; }
+.cd-main h1, .cd-sec h2, .cd-list li, .cd-sec p, .cd-card span, .cd-faq summary, .cd-faq p { overflow-wrap: anywhere; }
+.cd-sec p { line-height: 1.7; }
+.cd-list li { line-height: 1.55; }
+.cd-side img { aspect-ratio: 16 / 9; height: auto; }
+.cd-tabs::-webkit-scrollbar { display: none; }
+.cd-enroll { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+.cd-enroll.cd-inline { display: inline-flex; }
+.cd-faq summary { min-height: 44px; align-items: center; }
+
+/* Laptop / small desktop */
+@media (max-width: 1024px) {
+    .cd-wrap { grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; }
+}
+
+/* Tablet: sidebar upar aa jaati hai, image + price + button side by side */
+@media (max-width: 860px) {
+    .cd-wrap { grid-template-columns: 1fr; padding: 22px 5% 90px; gap: 20px; }
+    .cd-side { position: static; order: -1; display: grid; grid-template-columns: 240px 1fr; align-items: center; }
+    .cd-side img { height: 100%; min-height: 150px; aspect-ratio: auto; }
+    .cd-side-body { padding: 16px 18px; }
+    .cd-main h1 { font-size: 26px; }
+    .cd-tabs { margin-left: -5%; margin-right: -5%; padding-left: 5%; padding-right: 5%; }
+    .cd-sec { scroll-margin-top: 58px; }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .cd-top { padding: 12px 4%; }
+    .cd-back { font-size: 13px; }
+    .cd-wrap { padding: 16px 4% 96px; }
+    .cd-side { grid-template-columns: 1fr; }
+    .cd-side img { height: auto; min-height: 0; aspect-ratio: 16 / 9; }
+    .cd-main h1 { font-size: 23px; line-height: 1.3; }
+    .cd-stats { gap: 6px 14px; font-size: 13px; padding-bottom: 14px; }
+    .cd-sec { margin-top: 22px; }
+    .cd-sec h2 { font-size: 18px; }
+    .cd-sec p, .cd-list li { font-size: 14.5px; }
+    .cd-cards { grid-template-columns: 1fr; }
+    .cd-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .cd-facts div { min-width: 0; padding: 10px 14px; }
+    .cd-fee { flex-wrap: wrap; gap: 6px 10px; }
+    .cd-fee strong { font-size: 26px; }
+    .cd-chips span { font-size: 13px; padding: 6px 12px; }
+    .cd-faq { padding: 0 14px; }
+    .cd-faq summary { font-size: 14.5px; }
+    .cd-enroll.cd-inline { display: flex; width: 100%; }
+
+    /* Enroll button + price screen ke neeche chipka rahe */
+    .cd-side { background: transparent; border: 0; box-shadow: none; overflow: visible; }
+    .cd-side img { border-radius: 12px; }
+    .cd-side-body { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 4% calc(10px + env(safe-area-inset-bottom, 0px)); background: #fff; border-top: 1px solid #eadfe2; box-shadow: 0 -6px 18px rgba(28, 34, 52, 0.12); }
+    .cd-side-body .course-price { margin: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; }
+    .cd-side-body .course-price strong { font-size: 20px; }
+    .cd-side-body .cd-enroll { flex: 0 0 auto; padding: 10px 22px; }
+    .cd-side-body > .cd-enroll:only-child { flex: 1; }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+    .cd-main h1 { font-size: 21px; }
+    .cd-logo span { font-size: 12px; }
+    .cd-side-body .cd-enroll { padding: 10px 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .cd-enroll { transition: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+}
+
+/* ================= LAYOUT FIX + CLEAN CARDS =================
+   style.css me global "section { padding: 55px 6% }" hai (mobile par 40px 5%).
+   Wo course page ke .cd-sec par bhi lagta tha, isliye yahan override kiya hai. */
+.cd-sec { padding: 22px 24px; margin-top: 16px; background: #fff; border: 1px solid #eadfe2; border-radius: 14px; box-shadow: 0 2px 10px rgba(53, 16, 24, 0.04); }
+.cd-sec h2 { font-size: 20px; line-height: 1.3; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #f1e6e9; }
+.cd-sec p + p, .cd-sec .cd-fee + p, .cd-sec .cd-facts + p { margin-top: 10px; }
+.cd-sec .cd-mod:first-child { margin-top: 0; }
+.cd-sec ul + .cd-mod { margin-top: 18px; }
+.cd-sec .cd-list:empty { display: none; }
+.cd-card, .cd-facts div, .cd-faq { background: #fffaf7; }
+.cd-faq:last-child { margin-bottom: 0; }
+.cd-tabs { margin-bottom: 4px; }
+.cd-stats { align-items: center; }
+.cd-main > .cd-level { margin-top: 2px; }
+
+@media (max-width: 860px) {
+    /* tabs ka purana negative-margin hack hata diya (side se kat raha tha) */
+    .cd-tabs { margin-left: 0; margin-right: 0; padding-left: 0; padding-right: 0; }
+}
+
+@media (max-width: 600px) {
+    .cd-sec { padding: 16px 14px; margin-top: 12px; border-radius: 12px; }
+    .cd-sec h2 { font-size: 17px; margin-bottom: 10px; padding-bottom: 8px; }
+    .cd-mod { font-size: 15px; margin: 14px 0 8px; }
+    .cd-list { gap: 10px; }
+    .cd-list li { padding-left: 24px; }
+    .cd-tabs { gap: 6px; padding: 8px 0; }
+    .cd-tabs a { padding: 8px 13px; font-size: 12.5px; }
+    .cd-facts div { padding: 10px 12px; }
+    .cd-facts b { font-size: 15px; }
+}
